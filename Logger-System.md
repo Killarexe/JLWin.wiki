@@ -38,3 +38,21 @@ public class Main{
 }
 ```
 
+### You can transfer the logger message to JXTextArea, JXTextField and JXTextPane
+
+```java
+public class Main{
+
+    private static JXWindow window;
+    private static JXTextPane pane;
+    private static Logger logger = new Logger(Main.class);
+
+    public static void main(String[] args){
+        window = new JXWindow("Test Window", 1280, 720);
+        pane = new JXTextPane(1280, 700, false);
+        window.addComponent(pane.getTextPane());
+        logger.sendTextPane(pane); //You can use "sendTextArea()" for JXTextArea or "sendTextField()" for JXTextField! 
+        logger.info("Hello, World!");
+    }
+}
+```
