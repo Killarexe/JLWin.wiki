@@ -11,9 +11,13 @@ public class Main{
 ```
 
 2.Make The Window
+
   It's simple to create one you just need to create a JXWindow with some variables:
+
   String: Title of the Window
+
   int: Width of the Window
+
   int: Height of the Window
 
 ```java
