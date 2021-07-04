@@ -15,4 +15,5 @@ Read this follow pages:
 1. Discord Rich Presence
 # 3. Uncomplete features
 1. Create an OpenGL Window
-
+# 4.Others
+1. Create a Discord Application
